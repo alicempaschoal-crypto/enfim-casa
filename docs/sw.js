@@ -1,4 +1,4 @@
-const C="enfim-casa-v3";
+const C="enfim-casa-v4";
 self.addEventListener("install",e=>self.skipWaiting());
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith("enfim-casa")&&n!==C).map(n=>caches.delete(n)))).then(()=>clients.claim())));
 self.addEventListener("fetch",e=>{const r=e.request;if(r.method!=="GET"||r.headers.has("range")||/\.(mp4|pdf|zip)$/.test(new URL(r.url).pathname))return;
