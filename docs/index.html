@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <title>Guia da Casa, Simone e Marcelo</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Imagens, vídeos, caderno de apresentação, plantas, materiais e quantidades do projeto.">
+<meta name="description" content="Imagens, vídeos, caderno de apresentação, plantas, pré-orçamento e passo a passo do projeto.">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#30362C">
 <meta property="og:title" content="Guia da Casa, Simone e Marcelo">
-<meta property="og:description" content="Preparado para vocês. Imagens, vídeos, caderno de apresentação, plantas, materiais e quantidades.">
+<meta property="og:description" content="Preparado para vocês. Imagens, vídeos, caderno de apresentação, plantas, pré-orçamento e passo a passo.">
 <meta property="og:image" content="https://alicempaschoal-crypto.github.io/enfim-casa/img/preview.jpg">
 <meta property="og:url" content="https://alicempaschoal-crypto.github.io/enfim-casa/">
 <meta property="og:type" content="website">
@@ -38,19 +38,24 @@ dialog{border:0;padding:0;background:#171A14;color:#fff;width:100vw;height:100dv
 .bar{display:flex;gap:8px;align-items:center;padding:12px 14px;background:#22271F}.bar p{flex:1;line-height:1.25}.bar button,.bar a{min-width:46px;min-height:46px;border:0;border-radius:40px;background:#424A3C;color:#fff;font-weight:600;padding:8px 14px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
 footer{max-width:1200px;margin:0 auto;padding:22px 20px 50px;border-top:1px solid var(--lin);color:var(--mut);font-size:.95rem}
 @media(max-width:640px){body{font-size:16px}.bar{flex-wrap:wrap}.bar p{flex-basis:100%}dialog img{max-height:calc(100dvh - 130px)}.gr.m{grid-template-columns:repeat(2,minmax(0,1fr))}.qt{font-size:.95rem}.qt th,.qt td{padding:10px 9px}.qt .op{display:none}}
+.at{display:flex;flex-wrap:wrap;gap:10px}header .at{margin-top:18px}.at a{display:inline-flex;align-items:center;min-height:46px;padding:8px 20px;border-radius:40px;border:2px solid var(--manteiga);color:var(--manteiga);font-weight:600;text-decoration:none}
+.pac{padding:0 16px 16px}.pac>p{color:var(--mut);margin-bottom:10px}.pac .qt{margin-bottom:12px}summary .sl{float:right;font:600 .86rem/1.3 "Instrument Sans",system-ui,sans-serif;padding:4px 12px;border-radius:30px;background:#E3D9A6;margin-left:10px}summary .sl.ja{background:#ABC19E}
+.pas{list-style:none;margin:22px 0 0;padding:0;counter-reset:p;max-width:860px}.pas li{counter-increment:p;position:relative;padding:0 0 26px 62px}.pas li:before{content:counter(p);position:absolute;left:0;top:0;width:42px;height:42px;border-radius:50%;background:var(--musgo);color:var(--manteiga);font:400 1.2rem/42px var(--disp);text-align:center}.pas li:after{content:"";position:absolute;left:20px;top:48px;bottom:6px;width:2px;background:#ABC19E}.pas li:last-child:after{display:none}.pas b{display:block;font:400 1.25rem/1.3 var(--disp)}.pas small{display:inline-block;margin-top:6px;font-size:.88rem;font-weight:600;background:#ABC19E55;border-radius:30px;padding:3px 12px}
+.esp{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:10px}.esp div{background:#fff;border-radius:4px;padding:14px 16px}.esp b{display:block;font:400 1.12rem/1.3 var(--disp);margin-bottom:3px}
+@media(max-width:640px){summary .sl{float:none;display:table;margin:6px 0 0}}
 </style>
 </head>
 <body>
-<header><img src="c/img/X_fachada.jpg" alt="Fachada da casa vista da calçada"><div><h1>Guia da Casa</h1><p><b>Simone e Marcelo.</b> Tudo do projeto em um só lugar: escolham um assunto, vejam na tela e baixem o que quiserem.</p></div></header>
+<header><img src="c/img/X_fachada.jpg" alt="Fachada da casa vista da calçada"><div><h1>Guia da Casa</h1><p><b>Simone e Marcelo.</b> Tudo do projeto em um só lugar: escolham um assunto, vejam na tela e baixem o que quiserem.</p><p class="at"><a href="#comecar">Como começar</a><a href="#orcamento">Pré-orçamento</a></p></div></header>
 <nav aria-label="Assuntos"><div role="tablist" id="nv"></div></nav>
 <main id="mn"></main>
 <footer id="ft"></footer>
 <dialog id="dg" aria-label="Imagem ampliada"><div id="di"></div><div class="bar"><p id="dt"></p><button id="da" aria-label="Anterior">‹</button><button id="dp" aria-label="Próxima">›</button><button id="dz">Ampliar</button><a id="db" download>Baixar</a><button id="dx">Fechar</button></div></dialog>
-<script src="c/dados.js?v=4"></script><script src="c/plantas.js?v=4"></script><script src="g/lista.js?v=4"></script><script src="g/quant.js?v=4"></script>
+<script src="c/dados.js?v=5"></script><script src="c/plantas.js?v=5"></script><script src="g/lista.js?v=5"></script><script src="g/quant.js?v=5"></script><script src="g/comecar.js?v=5"></script>
 <script>
 {
 const L=window.LISTA,$=i=>document.getElementById(i),im=n=>`c/img/${n}.jpg`,A=DADOS.paginas.filter(p=>p.tipo==='amb'),sets={r:[],m:[]};
-const abas=[['renders','Renders'],['videos','Vídeos'],['caderno','Caderno'],['plantas','Plantas'],['materiais','Materiais'],['quantidades','Quantidades']];
+const abas=[['renders','Renders'],['videos','Vídeos'],['caderno','Caderno'],['orcamento','Pré-orçamento'],['comecar','Como começar'],['plantas','Plantas'],['materiais','Materiais'],['quantidades','Quantidades']];
 A.forEach(a=>a.vistas.forEach(v=>(v.estados||[{img:v.img}]).forEach(e=>sets.r.push({g:a.nome,a:e.img,t:(v.titulo||a.nome)+(e.rot?`, ${e.rot.toLowerCase()}`:'')}))));
 A.forEach(a=>a.mood&&sets.m.push({a:a.mood,t:'Materiais: '+a.nome}));sets.p=[{a:'planta_spa',t:'Planta mobiliada, com spa'},{a:'planta_mesa',t:'Planta mobiliada, sem spa'}];
 const th=(s,i)=>{const r=sets[s][i];return `<button data-set="${s}" data-i="${i}"><img loading="lazy" src="${im(r.a)}" alt="${r.t}"><span>${r.t}</span></button>`};
@@ -61,6 +66,8 @@ $('mn').innerHTML=`
 <section id="renders"><h2>Imagens do projeto</h2><p class="lead">${sets.r.length} imagens, ambiente por ambiente. Toquem em uma para ver em tela cheia.</p><div class="ac"><a class="bt p" href="${encodeURI(L.zip)}" download>Baixar todas as imagens</a></div>${A.map(a=>`<h3>${a.nome}</h3><div class="gr">${sets.r.map((r,i)=>r.g===a.nome?th('r',i):'').join('')}</div>`).join('')}</section>
 <section id="videos" hidden><h2>Vídeos do projeto</h2><p class="lead">O passeio pela casa, o que abre e fecha, e uma caminhada curta por ambiente.</p><h3>O projeto em movimento</h3><div class="gr v">${L.videos.filter(v=>v.r).map(vd).join('')}</div><h3>Caminhadas por ambiente</h3><div class="gr v">${L.videos.filter(v=>!v.r).map(vd).join('')}</div></section>
 <section id="caderno" hidden><h2>Caderno de apresentação</h2><p class="lead">A história do projeto do começo ao fim: a planta, cada ambiente, os materiais e tudo o que vocês pediram.</p><div class="ac"><a class="bt p" href="c/index.html">Abrir o caderno interativo</a><a class="bt" href="${encodeURI(L.pdf)}" download>Baixar em PDF</a></div><a href="c/index.html"><img class="gra" src="${im('Cena08')}" alt="Abrir o caderno interativo"></a></section>
+<section id="orcamento" hidden><h2>Pré-orçamento</h2><p class="lead">O que pedir para cada fornecedor, com as quantidades do projeto. Toquem em um grupo para abrir e copiem a lista para mandar no WhatsApp.</p><p class="av">Os preços ainda não estão aqui: eles entram quando os fornecedores responderem. As quantidades são do estudo preliminar e serão conferidas na obra.</p><h3>Por fornecedor</h3>${PACOTES.map((p,i)=>`<details><summary>${p.t}<span class="sl ${p.quando}">${p.quando==='ja'?'Já dá para cotar':'Esperar o detalhamento'}</span></summary><div class="pac"><p><b>${p.quem}.</b> ${p.pq}</p>${tq(0,p.l.map(l=>[nm(l[0],l[1]),l[2]]))}<button class="bt" data-cp="${i}">Copiar lista</button></div></details>`).join('')}<div class="ac"><a class="bt p" href="#comecar" data-ir="comecar">Ver como começar</a></div></section>
+<section id="comecar" hidden><h2>Como começar</h2><p class="lead">O caminho do estudo até a obra, um passo de cada vez.</p><ol class="pas">${PASSOS.map(p=>`<li><b>${p[0]}</b>${p[1]}<br><small>${p[2]}</small></li>`).join('')}</ol><h3>Por enquanto, esperem</h3><div class="esp">${ESPERAR.map(e=>`<div><b>${e[0]}</b>${e[1]}</div>`).join('')}</div><h3>A ordem da obra</h3><p class="lead">Uma sequência de referência. Quem executar ajusta com a Alice.</p><ol class="pas">${ORDEM.map(p=>`<li><b>${p[0]}</b>${p[1]}</li>`).join('')}</ol><div class="ac"><a class="bt p" href="#orcamento" data-ir="orcamento">Abrir o pré-orçamento</a></div></section>
 <section id="plantas" hidden><h2>Plantas</h2><p class="lead">Medidas do estudo preliminar, a conferir em obra antes da execução.</p><h3>O que muda</h3><div class="gr pl">${['hoje','sai','entra','medidas'].map(m=>`<div><b>${T[m]}</b>${planta(m)}</div>`).join('')}</div><h3>Mobiliada</h3><div class="gr pl">${th('p',0)+th('p',1)}</div></section>
 <section id="materiais" hidden><h2>Materiais</h2><p class="lead">A cor muda conforme a tela. A escolha final é feita com as amostras na mão.</p><h3>Pranchas por ambiente</h3><div class="gr">${sets.m.map((r,i)=>th('m',i)).join('')}</div><h3>Um por um</h3><div class="gr m">${usados.map(k=>{const m=DADOS.mat[k];return `<div><i style="background-color:${m.cor}${m.img?`;background-image:url(${im(m.img)})`:''}"></i><b>${m.nome}</b>${m.ref?`<p class="rf">${m.ref}</p>`:""}<p>${m.uso}. ${m.pq}</p></div>`}).join('')}</div></section>
 <section id="quantidades" hidden><h2>Quantidades</h2><p class="lead">Quanto de cada material o projeto usa, no total e em cada ambiente.</p><p class="av">São quantidades do estudo preliminar, tiradas do modelo 3D. Antes da compra, tudo é medido de novo na obra.</p>
@@ -74,7 +81,10 @@ $('ft').innerHTML=`${L.revisao}. As caminhadas usam as imagens do projeto e a pr
 $('nv').innerHTML=abas.map(a=>`<button role="tab" data-a="${a[0]}">${a[1]}</button>`).join('');
 const ir=(k,sobe)=>{abas.forEach(([a])=>$(a).hidden=a!==k);$('nv').querySelectorAll('button').forEach(b=>{const s=b.dataset.a===k;b.setAttribute('aria-selected',s);if(s&&sobe)b.scrollIntoView({block:'nearest',inline:'center'})});document.querySelectorAll('video').forEach(v=>v.pause());if(sobe){const y=document.querySelector('header').offsetHeight;if(scrollY>y)scrollTo(0,y)}};
 $('nv').onclick=e=>{const a=e.target.dataset.a;if(a){ir(a,1);try{history.replaceState(null,'','#'+a)}catch{}}};
-const h=location.hash.slice(1);ir(abas.some(a=>a[0]===h)?h:'renders');
+addEventListener('hashchange',()=>{const k=location.hash.slice(1);if(abas.some(a=>a[0]===k)){ir(k,1);scrollTo(0,document.querySelector('header').offsetHeight)}});const h=location.hash.slice(1);ir(abas.some(a=>a[0]===h)?h:'renders');
+const texto=p=>`${p.t} (casa de Simone e Marcelo)\n`+p.l.map(l=>`- ${l[0]}${l[1]?' | '+l[1]:''}${l[2]?' | '+l[2]:''}`).join('\n')+'\n\nQuantidades do estudo preliminar, a conferir na obra. Por favor, informar preço, prazo de entrega e validade.';
+const copia=async t=>{try{await navigator.clipboard.writeText(t);return true}catch{const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();const k=document.execCommand('copy');a.remove();return k}};
+$('mn').addEventListener('click',async e=>{const c=e.target.closest('[data-cp]'),l=e.target.closest('[data-ir]');if(c){const k=await copia(texto(PACOTES[c.dataset.cp]));c.textContent=k?'Lista copiada':'Não consegui copiar';setTimeout(()=>c.textContent='Copiar lista',2200)}if(l){e.preventDefault();ir(l.dataset.ir,1);history.replaceState(null,'','#'+l.dataset.ir)}});
 let S=[],N=0;const ver=()=>{const r=S[N];$('di').className='';$('dz').textContent='Ampliar';$('di').innerHTML=`<img src="${im(r.a)}" alt="${r.t}">`;$('dt').textContent=r.t;$('db').href=im(r.a)};
 $('mn').addEventListener('click',e=>{const b=e.target.closest('[data-set]');if(b){S=sets[b.dataset.set];N=+b.dataset.i;ver();$('dg').showModal()}});
 const an=d=>{N=(N+d+S.length)%S.length;ver()};$('da').onclick=()=>an(-1);$('dp').onclick=()=>an(1);$('dx').onclick=()=>$('dg').close();$('dz').onclick=()=>{$('dz').textContent=$('di').classList.toggle('z')?'Reduzir':'Ampliar'};
